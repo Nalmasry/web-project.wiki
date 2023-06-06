@@ -1,0 +1,2 @@
+this project aims to help kids improve there knowledge in math, colors, and language. we have used all the technologies that helps to build a website such as html, css, js, nodejs, express, and mongobd.
+  
